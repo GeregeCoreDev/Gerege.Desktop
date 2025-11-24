@@ -1,0 +1,8 @@
+<UserControl x:Class="Gerege_Desktop_App.Views.SalesView"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Height="400" Width="400">
+ <Grid>
+ <TextBlock Text="Sales Module" FontSize="18" FontWeight="Bold" />
+ </Grid>
+</UserControl>

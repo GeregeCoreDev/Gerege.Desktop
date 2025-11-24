@@ -8,6 +8,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using Gerege_Desktop_App.ViewModels;
 
 namespace Gerege_Desktop_App
 {
@@ -19,6 +20,7 @@ namespace Gerege_Desktop_App
         public MainWindow()
         {
             InitializeComponent();
+            this.DataContext = new ShellViewModel();
         }
     }
 }

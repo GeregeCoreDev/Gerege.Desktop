@@ -5,8 +5,30 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Gerege_Desktop_App"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        Title="Gerege Desktop" Height="600" Width="1000">
+    <DockPanel>
+        <ToolBar DockPanel.Dock="Top">
+            <TextBlock Text="Gerege" FontWeight="Bold" Margin="4" VerticalAlignment="Center" />
+            <Separator />
+            <Button Content="Login" Width="80" Margin="4" Command="{Binding ShowLoginCommand}" />
+            <TextBlock Text="Current User:" Margin="12,0,4,0" VerticalAlignment="Center" />
+            <TextBlock Text="{Binding CurrentUserDisplay}" VerticalAlignment="Center" />
+        </ToolBar>
 
-    </Grid>
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="220" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" BorderBrush="#DDD" BorderThickness="0,0,1,0">
+                <StackPanel>
+                    <TextBlock Text="Modules" FontWeight="Bold" Margin="8" />
+                    <ListBox ItemsSource="{Binding Modules}" SelectedItem="{Binding SelectedModule}" DisplayMemberPath="Title" Margin="8" />
+                </StackPanel>
+            </Border>
+
+            <ContentControl Grid.Column="1" Content="{Binding SelectedModule.Content}" Margin="12" />
+        </Grid>
+    </DockPanel>
 </Window>
